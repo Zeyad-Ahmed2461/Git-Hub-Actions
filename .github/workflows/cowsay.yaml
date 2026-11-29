@@ -7,14 +7,9 @@ jobs:
     ascii_job:
         runs-on: ubuntu-latest
         steps:
-            - name: install cowsay package
-              run: sudo apt-get install cowsay -y
-
+            - name: Checkout
+              uses: actions/checkout@v7.0.1
+            - name: add permission
+              run: chmod +x script.sh
             - name: execute cowsay cmd
-              run: cowsay -f dragon "run for cover, iam a dragon... RAWR" > dragon.txt
-            - name: test file exist
-              run:  grep -i "dragon" dragon.txt 
-            - name: read file
-              run:  cat dragon.txt
-            - name: list files
-              run:  ls -l
+              run: ./script.sh
