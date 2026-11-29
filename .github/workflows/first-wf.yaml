@@ -1,0 +1,14 @@
+name: first workflow
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  print_name:  # name of job
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello, GitHub Actions!"
+      - name: create file 
+        run : touch file.txt
