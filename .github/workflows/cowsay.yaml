@@ -14,3 +14,5 @@ jobs:
               run: grep -i "dragon" dragon.txt
             - name: read file
               run: cat dragon.txt
+            - name: list file
+              run: ls -l 
