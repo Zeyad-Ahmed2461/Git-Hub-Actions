@@ -15,5 +15,5 @@ jobs:
             - name: upload artifact 
               uses: actions/upload-artifact@v7
               with:
-                name: my-artifact
+                name: my-artifacto
                 path: dragon.txt
