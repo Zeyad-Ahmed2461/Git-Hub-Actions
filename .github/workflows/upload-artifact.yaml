@@ -1,9 +1,9 @@
-name: generate ascii artwork
+name: upload artifact
 
 on: push
 
 jobs:
-     ascii_job:
+     build-job1:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout
@@ -17,3 +17,4 @@ jobs:
               with:
                 name: my-artifacto
                 path: dragon.txt
+                 
