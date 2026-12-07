@@ -13,6 +13,7 @@ jobs:
             - name: install cowsay package
               run: ./script.sh
      sec-jobs:
+        needs: ascii_job
         runs-on: ubuntu-latest
         steps:
         - name: print msg
