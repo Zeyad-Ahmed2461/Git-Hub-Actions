@@ -1,0 +1,12 @@
+name: first workflow
+
+on: push
+
+jobs: 
+    print_name:
+        runs-on: ubuntu-latest
+        steps:
+            - name: print msg
+              run: echo "hello zeyad"
+            - name: create file
+              run: touch file.txt
