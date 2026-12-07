@@ -10,3 +10,5 @@ jobs:
               run: echo "hello zeyad"
             - name: create file
               run: touch file.txt
+            - name: Setup Node.js environment
+              uses: actions/setup-node@v7.2.0  
