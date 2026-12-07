@@ -1,0 +1,19 @@
+name: multi-job
+
+on: push
+
+jobs:
+     ascii_job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7.0.1
+            - name: permission
+              run: chmod +x script.sh
+            - name: install cowsay package
+              run: ./script.sh
+     sec-jobs:
+        runs-on: ubuntu-latest
+        steps:
+        - name: print msg
+          run: echo "hello from secound job"
