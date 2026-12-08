@@ -1,0 +1,17 @@
+name: upload/download artifact
+
+on: 
+    push
+
+jobs:
+     ascii_job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7.0.1
+            - name: permission
+              run: chmod +x script.sh
+            - name: install cowsay package
+              run: ./script.sh    
+            - name: cat dragon.txt 
+              run: cat dragon.txt 
